@@ -1,0 +1,281 @@
+/* Container del carrusel */
+#carouselExampleIndicators {
+  margin: 2rem auto; /* Centrado y separación vertical */
+  max-width: 1000px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Carrusel inner */
+.carousel-inner {
+  border-radius: 15px;
+}
+
+/* Imágenes */
+.carousel-item img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+/* Efecto hover en imagen */
+.carousel-item img:hover {
+  transform: scale(1.05);
+}
+
+/* Botones de navegación */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+/* Indicadores (dots) */
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.7);
+}
+
+.carousel-indicators .active {
+  background-color: #ff7f9b; /* Color pastel rosado */
+}
+
+/* Texto de accesibilidad (visually-hidden) */
+.visually-hidden {
+  position: absolute;
+  clip: rect(0 0 0 0);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* Card del formulario */
+.ventas-card {
+  max-width: 400px;
+  background: #fff0f5; /* rosa pastel */
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* Botón rosa pastel */
+.btn-pink {
+  background-color: #ff7f9b;
+  border: none;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-pink:hover {
+  background-color: #ff5a7a;
+}
+
+/* Mensaje de confirmación */
+.mensaje {
+  font-weight: 500;
+  color: #ff4d6d;
+}
+
+/* Navbar principal */
+.navbar {
+  background-color: #fff0f5 !important; /* rosa pastel suave */
+  font-family: 'Roboto', sans-serif;
+  padding: 0.8rem 1rem;
+  border-radius: 0 0 15px 15px;
+}
+
+/* Logo */
+.navbar-brand img {
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Links */
+.navbar .nav-link {
+  color: #ff5a7a !important; /* rosa intenso para links */
+  font-weight: 500;
+  margin-right: 1rem;
+  transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+  color: #ff2e5b !important;
+}
+
+/* Dropdown */
+.navbar .dropdown-menu {
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  background-color: #fff0f5;
+}
+
+.navbar .dropdown-item {
+  color: #ff5a7a;
+  transition: background 0.3s, color 0.3s;
+}
+
+.navbar .dropdown-item:hover {
+  background-color: #ff7f9b;
+  color: white;
+}
+
+/* Toggle (hamburguesa) */
+.navbar-toggler {
+  border-color: #ff5a7a !important;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,90,122,1%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+/* Sombra sutil */
+.shadow-sm {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+}
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.producto-card {
+  background-color: #fff0f5; /* rosa pastel */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+}
+
+.btn-pink {
+  background-color: #ff7f9b;
+  border: none;
+  color: white;
+  width: 100%;
+  font-weight: 500;
+}
+
+.btn-pink:hover {
+  background-color: #ff5a7a;
+}
+
+/* === ESTILO GENERAL === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #FFF8F7;
+  margin: 0;
+  padding: 0;
+}
+
+/* === CONTENEDOR DE PRODUCTOS === */
+.productos-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 30px;
+  gap: 20px;
+}
+
+/* === TARJETA DE PRODUCTO === */
+.producto-card {
+  background-color: #FFFFFF;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  border: none;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* === IMAGEN DEL PRODUCTO === */
+.producto-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* === TITULO Y TEXTO === */
+.producto-card .card-title {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 5px;
+}
+
+.producto-card .card-text {
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* === PRECIO === */
+.producto-card .card-text:last-of-type {
+  font-size: 1rem;
+  color: #E26D8A;
+  font-weight: bold;
+}
+
+/* === BOTÓN === */
+.producto-card button {
+  background-color: #F8AFA6 !important;
+  border: none !important;
+  border-radius: 25px !important;
+  color: white !important;
+  font-weight: 600;
+  padding: 6px 18px !important;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.producto-card button:hover {
+  background-color: #E26D8A !important;
+  transform: scale(1.05);
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .productos-container {
+    padding: 15px;
+    gap: 15px;
+  }
+  .producto-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .producto-card {
+    width: 90%;
+  }
+}
+
+.btn-outline-pink {
+  background-color: #f8afa6;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 25px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-outline-pink:hover {
+  background-color: #e26d8a;
+  transform: scale(1.05);
+}
+
